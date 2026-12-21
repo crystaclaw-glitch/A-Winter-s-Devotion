@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Buat Solasta, dari temanmu</title>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=Special+Elite&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<svg width="0" height="0" style="position:absolute"><filter id="wob"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="5"/></filter></svg>
+<canvas id="snow"></canvas>
+<audio id="bgm" src="music/lagu.mp3" loop preload="auto"></audio>
+<div id="gate"><p class="hand">haloo haloo, solasta…</p><h1>ini ada titipan<br>buat kamu</h1><button id="open">buka</button></div>
+<button id="mu" aria-label="musik"></button>
+<main id="page">
+<header class="strip rv"><span>24 DES · 2026</span><h1>Selamat Natal, <em>Solasta!</em></h1><p>dari temanmu, mari rayakan natal! ❄</p></header>
+
+<section class="card kraft tape rv" style="--r0:-2deg"><h2>pohon kecil <small>(pencet bola-bolanya)</small></h2>
+<svg class="tree" viewBox="0 0 200 250"><g filter="url(#wob)"><path d="M100 22 L150 98 Q156 106 144 106 L56 106 Q44 106 50 98 Z" fill="#3b7a4d"/><path d="M100 64 L164 152 Q170 160 158 160 L42 160 Q30 160 36 152 Z" fill="#33703f"/><path d="M100 112 L180 212 Q186 220 174 220 L26 220 Q14 220 20 212 Z" fill="#2b6038"/><rect x="88" y="220" width="24" height="24" rx="3" fill="#8a5a34"/><path d="M100 2 l5 13 13 1-10 8 4 13-12-7-12 7 4-13-10-8 13-1z" fill="#f2c14e"/><path d="M60 100 Q100 122 140 100 M48 154 Q100 180 152 154" stroke="#f6ead7" stroke-width="3" stroke-dasharray="2 7" stroke-linecap="round" fill="none"/></g>
+<circle class="or" cx="100" cy="78" r="8" fill="#f2b6c0"/><circle class="or" cx="78" cy="132" r="9" fill="#c8283a"/><circle class="or" cx="124" cy="136" r="8" fill="#f2c14e"/><circle class="or" cx="64" cy="190" r="9" fill="#f6ead7"/><circle class="or" cx="108" cy="184" r="9" fill="#f2b6c0"/><circle class="or" cx="146" cy="196" r="9" fill="#c8283a"/></svg>
+<p class="wish" id="wish">ada doa di tiap bola ✦</p></section>
+
+<section class="card letter tape rv" style="--r0:2deg"><p class="hand">Solasta,</p>
+<p>Jujur aku bingung mau ngasih apa. Ya udah, aku bikinin ini aja. Semoga kamu suka ya.</p>
+<p>Makasih udah jadi teman yang enak diajak ngobrol, ngetawain hal receh bareng, dan nggak pernah bikin aku merasa sendirian. Itu hadiah buat aku, tiap hari.</p>
+<p>Semoga Natal ini hangat, dompetmu aman, perutmu kenyang, dan 2027 baik sama kamu.</p>
+<p>Merry Christmas! 🎄<br><span class="hand">— temanmu</span></p>
+<p style="font-size:13px;opacity:.7;margin:0">PS: nanti kita rayakan natal di tahun berikutnya ya!.</p></section>
+
+<section class="card snow-box tape rv" style="--r0:-1.5deg"><h2>bantu aku bikin manusia salju</h2>
+<div class="stage"><div id="hi">halo, Solasta!</div>
+<svg id="sm-svg" viewBox="0 0 260 320"><ellipse cx="130" cy="305" rx="95" ry="9" fill="#a9c3d6"/><g id="sm" filter="url(#wob)">
+<g class="pc"><ellipse cx="130" cy="252" rx="68" ry="56" fill="#fff" stroke="#c4d6e6" stroke-width="3"/></g>
+<g class="pc"><ellipse cx="132" cy="176" rx="51" ry="45" fill="#fff" stroke="#c4d6e6" stroke-width="3"/></g>
+<g class="pc"><ellipse cx="127" cy="112" rx="37" ry="33" fill="#fff" stroke="#c4d6e6" stroke-width="3"/></g>
+<g class="pc"><g id="eyes"><circle cx="115" cy="106" r="4.5" fill="#222"/><circle cx="141" cy="104" r="4.5" fill="#222"/></g><circle cx="106" cy="119" r="6" fill="#f4a3b0" opacity=".7"/><circle cx="150" cy="117" r="6" fill="#f4a3b0" opacity=".7"/><path d="M114 123q14 10 28-1" stroke="#222" stroke-width="2.5" fill="none" stroke-linecap="round"/></g>
+<g class="pc"><path d="M128 111 Q152 113 176 123 Q152 124 128 118 Z" fill="#f08a24"/></g>
+<g class="pc"><path d="M90 140 Q128 160 166 138 L168 152 Q128 174 88 154 Z" fill="#c8283a"/><g id="tail"><path d="M146 156 l16 -2 8 40 -17 4z" fill="#a81f30"/></g></g>
+<g class="pc"><path d="M94 92 Q96 56 128 54 Q160 56 160 90 Q128 82 94 92Z" fill="#2f6d44"/><circle cx="127" cy="50" r="9" fill="#f6ead7"/></g>
+<g class="pc"><circle cx="132" cy="168" r="4" fill="#222"/><circle cx="133" cy="188" r="4" fill="#222"/><circle cx="132" cy="208" r="4" fill="#222"/><path d="M84 170 Q60 162 40 138 M60 160 q-6-14-4-24" stroke="#6b4a2b" stroke-width="5" fill="none" stroke-linecap="round"/><g id="arm"><path d="M180 168 Q206 160 228 134 M214 148 q10-10 10-22" stroke="#6b4a2b" stroke-width="5" fill="none" stroke-linecap="round"/></g></g>
+</g></svg></div>
+<div id="tray"><button>bola besar</button><button>bola tengah</button><button>kepala</button><button>mata</button><button>hidung</button><button>syal</button><button>topi</button><button>tangan</button></div>
+<button id="again">bongkar, bikin lagi</button></section>
+<p class="sign">sampai ketemu di tahun depan ✦</p>
+</main>
+<script src="script.js"></script></body></html>
