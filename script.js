@@ -16,10 +16,24 @@ function burst(x,y,ch='✦'){for(let k=0;k<9;k++){const s=document.createElement
 // muncul pelan saat di-scroll
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.15});
 $$('.rv').forEach(r=>io.observe(r));
-// pohon
-const WS=["Semoga rezekimu sebanyak salju ❄","Semoga selalu dikelilingi orang baik","Semoga 2027 isinya hal yang kamu tunggu","Semoga hatimu hangat, apa pun cuacanya","Semoga tawamu makin sering","Makasih ya, udah jadi temanku"];
-const CL=['#f2b6c0','#c8283a','#f2c14e','#f6ead7','#7fb98f'];let wi=0;
-$$('.or').forEach(o=>o.onclick=e=>{o.classList.remove('sw');void o.getBoundingClientRect();o.classList.add('sw');o.setAttribute('fill',CL[Math.floor(Math.random()*CL.length)]);$('#wish').textContent=WS[wi++%WS.length];burst(e.clientX,e.clientY)});
+// pohon: urutan doa mengikuti urutan bola di index.html
+const WS=[
+ "May your smile never run out of reasons.",          // pink (atas)
+ "May life spoil you with lovely little surprises.",  // hijau
+ "May all the love you give return to you tenfold.",  // kuning (tengah)
+ "May I always be one of your happiest places.",      // putih
+ "May happiness chase you wherever you wander.",      // pink (bawah)
+ "May all your little dreams find their way to you."  // kuning (bawah)
+];
+const LAST="How fortunate I am that your footsteps chose to walk beside mine.";
+const seen=new Set();let lastShown=false,lastTimer;
+$$('.or').forEach((o,i)=>o.onclick=e=>{
+ o.classList.remove('sw');void o.getBoundingClientRect();o.classList.add('sw');
+ clearTimeout(lastTimer);$('#wish').textContent=WS[i];burst(e.clientX,e.clientY);
+ seen.add(i);
+ // kalimat penutup muncul setelah keenam bola dibuka
+ if(seen.size==WS.length&&!lastShown)lastTimer=setTimeout(()=>{$('#wish').textContent=LAST;lastShown=true},4000);
+});
 // manusia salju
 const P=$$('.pc'),B=$$('#tray button'),have=new Set(),can=i=>i<3?(i==0||have.has(i-1)):have.has(2);
 function ref(){B.forEach((b,i)=>{b.disabled=have.has(i)||!can(i);b.classList.toggle('ok',have.has(i))})}
