@@ -41,6 +41,6 @@ B.forEach((b,i)=>b.onclick=e=>{have.add(i);P[i].classList.add('show');ref();
  const r=$('#sm-svg').getBoundingClientRect();burst(r.left+r.width/2,r.top+r.height*(i<3?.8-i*.2:.4),'❄');
  if(have.size==8){$('#page').classList.add('done');$('#hi').classList.add('on');$('#again').classList.add('on')}});
 $('#again').onclick=()=>{have.clear();P.forEach(p=>p.classList.remove('show'));$('#page').classList.remove('done');$('#hi').classList.remove('on');$('#again').classList.remove('on');ref()};
-const GG=["hehe, geli!","jangan dicolek, dingin!","Merry Christmas!","aku nggak bakal meleleh kok","halo, Solasta!"];let gi=0;
+const GG=["hehe, geli!","jangan dicolek, dingin!","Merry Christmas!","aku nggak bakal meleleh kok","Hullo, Cherlys!"];let gi=0;
 $('#sm-svg').onclick=e=>{if(have.size<8)return;$('#hi').textContent=GG[gi++%GG.length];burst(e.clientX,e.clientY,'❄')};
 ref();
